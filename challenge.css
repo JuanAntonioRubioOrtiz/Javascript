@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+li.goed { color: #2b8a3e; }
+li.fout { color: #c92a2a; font-weight: bold; }
+code { background: #f1f3f5; padding: 0 .3rem; border-radius: 4px; }
+a { color: #1971c2; }
