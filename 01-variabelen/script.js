@@ -24,7 +24,17 @@ console.log(
     typeof true,
 );
 // 🥈 Zilver
+function levelUp() {
+  level = level + 1;
+  return console.log("Level up! Nu level " + level);
+}
+console.log(levelUp());
 
+let xp = 0;
+let xptekst = "250";
+console.log("Zonder Number(): " + (xp + xptekst));
+
+console.log("XP: " + (Number(xptekst) + xp));
 // 🥇 Goud
 
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
