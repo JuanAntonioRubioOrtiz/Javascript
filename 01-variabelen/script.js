@@ -36,5 +36,17 @@ console.log("Zonder Number(): " + (xp + xptekst));
 
 console.log("XP: " + (Number(xptekst) + xp));
 // 🥇 Goud
+let gamertag = "ShadowFox";
+let vriendtag = "PixelPanda";
+
+function wisselen() {
+  let tijdelijk = gamertag;
+  gamertag = vriendtag;
+  vriendtag = tijdelijk;
+  return console.log("Na het wisselen: " + gamertag + "-" + vriendtag);
+}
+console.log("Voor het wisselen: " + gamertag + "-" + vriendtag);
+wisselen();
 
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
+document.querySelector("#uitvoer").textContent = "Ingelogd als " + gamertag;
