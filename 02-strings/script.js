@@ -39,3 +39,5 @@ function klinkers() {
 console.log(`Klinkers in ${voornaam} ${achternaam}: ${klinkers()}`);
 
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
+document.querySelector("#uitvoer").textContent =
+  `${korteTag()}_${getal} heeft ${klinkers()} klinkers in de naam`;
