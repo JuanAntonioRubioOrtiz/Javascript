@@ -21,5 +21,16 @@ if (heeftTicket === false) {
   console.log("Sorry, alleen met een volwassene.");
 }
 // 🥇 Goud
-
+let ticket = 60;
+let isStudent = false;
+let dag = "zaterdag";
+if (leeftijd < 18 || isStudent === true) {
+  let korting = ticket * (25 / 100);
+  ticket = ticket - korting;
+}
+if (dag === "zaterdag" || dag === "zondag") {
+  ticket = ticket + 10;
+}
+console.log(`Je betaalt ${ticket} euro`);
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
+document.querySelector("#uitvoer").textContent = `Je betaalt ${ticket} euro`;
