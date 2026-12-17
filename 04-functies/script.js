@@ -31,11 +31,25 @@ return prijs;
 
 // 🥇 Goud
 function totaalMetCode(prijs, aantal, code) {
-  // jouw code (gebruik totaalTeBetalen!)
+  let kortingProcent = 0;
+  if(code === "STUDENT"||
+     code === "student"
+    ){
+      kortingProcent = 25; 
+    } else if(
+      code === "WELKOM10"||
+      code === "welkom10"
+  ){
+    kortingProcent = 10;
+  }else{
+    kortingProcent = 0;
+  }
+  prijs = totaalTeBetalen(prijs, aantal, kortingProcent);
+  return prijs;
 }
 
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
-
+document.querySelector("#uitvoer").textContent = `2 sneakers van 60 euro met code STUDENT: ${totaalMetCode(60, 2, 'STUDENT')} euro`
 // --- checks (niet aanpassen) ---
 // 🥉 Brons
 check("begroet('Mo')", begroet("Mo"), "Hoi Mo!");
