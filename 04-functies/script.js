@@ -3,20 +3,18 @@
 
 // 🥉 Brons
 function begroet(naam) {
-  // jouw code
+  return `Hoi ${naam}!`
 }
 
 function prijsMetKorting(prijs, kortingProcent) {
-  // jouw code
+  let korting = prijs * (kortingProcent/100);
+  prijs = prijs - korting;
+  return prijs;
 }
 
 // 🥈 Zilver
 function verzendkosten(totaal) {
-  // jouw code
-}
 
-function totaalTeBetalen(prijs, aantal, kortingProcent) {
-  // jouw code (gebruik prijsMetKorting en verzendkosten!)
 }
 
 // 🥇 Goud
