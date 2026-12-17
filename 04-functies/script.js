@@ -14,7 +14,19 @@ function prijsMetKorting(prijs, kortingProcent) {
 
 // 🥈 Zilver
 function verzendkosten(totaal) {
+  if(totaal >= 50){
+    return totaal = 0;
+  }else{
+    return totaal = 5;
+  }
+}
 
+function totaalTeBetalen(prijs, aantal, kortingProcent) {
+prijs  = prijs * aantal;
+prijs = prijsMetKorting(prijs, kortingProcent);
+let totaal = prijs;
+prijs = prijs + verzendkosten(totaal)
+return prijs;
 }
 
 // 🥇 Goud
